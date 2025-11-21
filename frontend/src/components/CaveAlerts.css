@@ -1,0 +1,169 @@
+.cave-alerts-container {
+  margin-top: 20px;
+}
+
+/* Current Condition Styles */
+.cave-condition {
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border-left: 4px solid;
+}
+
+.cave-condition.condition-good {
+  background: #e8f5e9;
+  border-color: #4caf50;
+}
+
+.cave-condition.condition-caution {
+  background: #fff3e0;
+  border-color: #ff9800;
+}
+
+.cave-condition.condition-danger {
+  background: #ffebee;
+  border-color: #f44336;
+}
+
+.cave-condition.condition-closed {
+  background: #f3e5f5;
+  border-color: #9c27b0;
+}
+
+.condition-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.condition-status {
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.condition-good .condition-status {
+  color: #2e7d32;
+}
+
+.condition-caution .condition-status {
+  color: #e65100;
+}
+
+.condition-danger .condition-status {
+  color: #c62828;
+}
+
+.condition-closed .condition-status {
+  color: #6a1b9a;
+}
+
+.condition-updated {
+  font-size: 11px;
+  color: #666;
+  font-style: italic;
+}
+
+.condition-description {
+  margin: 8px 0;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.condition-reporter {
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  display: block;
+  margin-top: 8px;
+}
+
+/* Alerts List Styles */
+.cave-alerts-list {
+  margin-top: 20px;
+}
+
+.cave-alerts-list h4 {
+  margin-bottom: 12px;
+  color: #333;
+  font-size: 16px;
+}
+
+.cave-alert {
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border-left: 3px solid;
+}
+
+.cave-alert.alert-info {
+  background: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.cave-alert.alert-warning {
+  background: #fff8e1;
+  border-color: #ffc107;
+}
+
+.cave-alert.alert-critical {
+  background: #ffebee;
+  border-color: #f44336;
+}
+
+.alert-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.alert-icon {
+  font-size: 18px;
+}
+
+.alert-title {
+  font-weight: 600;
+  color: #333;
+  flex: 1;
+  font-size: 14px;
+}
+
+.alert-severity {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.5px;
+}
+
+.alert-severity.info {
+  background: #2196f3;
+  color: white;
+}
+
+.alert-severity.warning {
+  background: #ffc107;
+  color: #333;
+}
+
+.alert-severity.critical {
+  background: #f44336;
+  color: white;
+}
+
+.alert-message {
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+
+.alert-dates {
+  font-size: 11px;
+  color: #666;
+  font-style: italic;
+  margin-top: 8px;
+}

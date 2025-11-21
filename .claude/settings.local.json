@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(start http://localhost:5178)",
+      "Bash(start http://localhost:5179)",
+      "Bash(dir:*)",
+      "Bash(del \"frontend\\src\\types\\cave.ts\")",
+      "Bash(start http://localhost:5180)",
+      "Bash(move:*)",
+      "Bash(echo:*)",
+      "Bash(\"frontend/src/components/CaveDetails.css\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

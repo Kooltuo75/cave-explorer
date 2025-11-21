@@ -1,0 +1,256 @@
+.cave-weather {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  border: 1px solid #3498db;
+}
+
+.cave-weather h3 {
+  margin: 0 0 1rem 0;
+  color: #3498db;
+  font-size: 1.4rem;
+}
+
+.cave-weather h4 {
+  margin: 0 0 0.75rem 0;
+  color: #3498db;
+  font-size: 1.1rem;
+}
+
+.cave-weather.loading,
+.cave-weather.error {
+  text-align: center;
+  padding: 2rem;
+  color: #95a5a6;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 1rem;
+  border: 4px solid #34495e;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.current-weather {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.weather-icon-large {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.weather-temp {
+  flex: 1;
+}
+
+.temp-value {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ecf0f1;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.temp-description {
+  font-size: 1.1rem;
+  color: #3498db;
+  text-transform: capitalize;
+}
+
+.weather-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.weather-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detail-label {
+  font-size: 0.85rem;
+  color: #95a5a6;
+}
+
+.detail-value {
+  font-size: 1.1rem;
+  color: #ecf0f1;
+  font-weight: 600;
+}
+
+.weather-alerts {
+  margin: 1rem 0;
+}
+
+.weather-alert {
+  background: rgba(231, 76, 60, 0.1);
+  border-left: 4px solid #e74c3c;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.weather-alert.severity-extreme {
+  background: rgba(192, 57, 43, 0.2);
+  border-left-color: #c0392b;
+}
+
+.weather-alert.severity-severe {
+  background: rgba(231, 76, 60, 0.15);
+  border-left-color: #e74c3c;
+}
+
+.weather-alert.severity-moderate {
+  background: rgba(243, 156, 18, 0.1);
+  border-left-color: #f39c12;
+}
+
+.weather-alert.severity-minor {
+  background: rgba(52, 152, 219, 0.1);
+  border-left-color: #3498db;
+}
+
+.alert-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.alert-icon {
+  font-size: 1.2rem;
+}
+
+.alert-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ecf0f1;
+}
+
+.alert-description {
+  font-size: 0.9rem;
+  color: #bdc3c7;
+  line-height: 1.4;
+}
+
+.safety-recommendation {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(39, 174, 96, 0.1);
+  border: 2px solid #27ae60;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.safety-recommendation.level-caution {
+  background: rgba(243, 156, 18, 0.1);
+  border-color: #f39c12;
+}
+
+.safety-recommendation.level-danger {
+  background: rgba(231, 76, 60, 0.1);
+  border-color: #e74c3c;
+}
+
+.safety-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.safety-message {
+  color: #ecf0f1;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.weather-forecast {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(52, 152, 219, 0.2);
+}
+
+.forecast-days {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 0.75rem;
+}
+
+.forecast-day {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  padding: 1rem 0.5rem;
+  text-align: center;
+  transition: all 0.2s;
+}
+
+.forecast-day:hover {
+  background: rgba(52, 152, 219, 0.1);
+  transform: translateY(-2px);
+}
+
+.forecast-date {
+  font-size: 0.85rem;
+  color: #95a5a6;
+  margin-bottom: 0.5rem;
+}
+
+.forecast-icon {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.forecast-temps {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.temp-high {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+.temp-low {
+  color: #3498db;
+  font-weight: 600;
+}
+
+.forecast-precip {
+  font-size: 0.8rem;
+  color: #3498db;
+  margin-top: 0.25rem;
+}
+
+.weather-note {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(52, 152, 219, 0.2);
+  color: #7f8c8d;
+  font-size: 0.85rem;
+  text-align: center;
+}
