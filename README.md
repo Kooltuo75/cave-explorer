@@ -1,15 +1,40 @@
 # Cave Explorer
 
-An interactive web application for discovering and exploring caves around the world with 3D depth visualization.
+An interactive web application for discovering and exploring caves around the world with comprehensive features for trip planning and safety.
+
+🌐 **Live Demo**: Coming soon (Vercel deployment in progress)
+📦 **GitHub**: https://github.com/Kooltuo75/cave-explorer
+
+## Current Status
+
+**Version**: 1.0.0
+**Total Caves**: 339 caves from around the world
+**Git Repository**: ✅ Initialized and pushed to GitHub
+**Deployment**: 🚧 In progress (Vercel setup)
 
 ## Features
 
-- **Interactive Map**: Powered by Mapbox GL JS with 3D terrain
-- **Cave Search & Filtering**: Search by location, difficulty, features, depth, and length
-- **3D Depth Visualization**: Explore cave structures layer by layer with Three.js
-- **Geolocation**: Find caves near your current location
-- **Comprehensive Cave Data**: Details on length, depth, features, access restrictions
-- **Progressive Loading**: Start with Michigan, expand to US, then worldwide
+### Core Features
+- **Interactive Map**: Powered by Mapbox GL JS with clustering and color-coded markers
+- **339 Caves Worldwide**: USA, Europe, Asia, South America, Australia, Middle East, and more
+- **Cave Search & Filtering**: Search by name, location, difficulty, features, depth, and length
+- **3D Cave Visualization**: Explore cave structures layer by layer with Three.js
+- **Geolocation**: Find caves near your current location with distance calculations
+
+### Planning & Safety Features
+- **Route Planner**: Plan multi-cave trips with automatic distance calculation
+- **Route Optimization**: Nearest-neighbor algorithm to minimize travel distance
+- **Google Maps Export**: Export your route directly to Google Maps for navigation
+- **Weather Integration**: Real-time weather data for cave locations
+- **Equipment Checklist**: Comprehensive gear tracking for cave exploration
+- **Emergency Contacts**: Store and manage emergency contact information
+- **Trip Sharing**: Share your cave exploration plans with friends and family
+- **Offline Downloads**: Download cave data for offline access
+
+### Cave Comparison
+- **Side-by-Side Comparison**: Compare multiple caves by depth, length, difficulty, and features
+- **Visual Charts**: Radar charts for feature comparison
+- **Smart Recommendations**: Find similar caves based on characteristics
 
 ## Tech Stack
 
